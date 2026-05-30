@@ -1,0 +1,25 @@
+{
+  "talentos": [
+    {
+      "id": 1,
+      "nombre": "Ana Silva",
+      "profesion": "Desarrolladora Frontend",
+      "descripcion": "Especialista en React y accesibilidad web (WCAG 2.1).",
+      "imagen": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Gómez",
+      "profesion": "Analista de Datos",
+      "descripcion": "Experto en Python y visualización de datos con PowerBI.",
+      "imagen": "https://via.placeholder.com/150"
+    }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "pregunta": "¿Cómo funciona la búsqueda inversa?",
+      "respuesta": "Las empresas buscan proactivamente el talento en nuestra plataforma garantizando no discriminación."
+    }
+  ]
+}
