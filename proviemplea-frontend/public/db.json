@@ -2,17 +2,17 @@
   "talentos": [
     {
       "id": 1,
-      "nombre": "Ana Silva",
+      "nombre": "Sandra Sombra",
       "profesion": "Desarrolladora Frontend",
       "descripcion": "Especialista en React y accesibilidad web (WCAG 2.1).",
-      "imagen": "https://via.placeholder.com/150"
+      "imagen": "/Sombra.png"
     },
     {
       "id": 2,
-      "nombre": "Carlos Gómez",
+      "nombre": "Vergilio Yamato",
       "profesion": "Analista de Datos",
       "descripcion": "Experto en Python y visualización de datos con PowerBI.",
-      "imagen": "https://via.placeholder.com/150"
+      "imagen": "/Vergil.jpg"
     }
   ],
   "faq": [
