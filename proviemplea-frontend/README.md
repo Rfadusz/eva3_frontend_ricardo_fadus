@@ -3,7 +3,11 @@
 Plataforma frontend desarrollada para el Departamento de Empleo de la Municipalidad de Providencia, optimizando la intermediación laboral eliminando sesgos y procesos manuales.
 
 ## 🛠 Instrucciones de Instalación
-1. Clonar el repositorio: `git clone https://github.com/tu-usuario/proviemplea-frontend.git`
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/Rfadusz/proviemplea-plataforma-laboral.git
+   cd proviemplea-plataforma-laboral
 2. Instalar dependencias: `npm install`
 3. Ejecutar entorno de desarrollo: `npm run dev`
 4. Abrir en el navegador local (`http://localhost:5173`)
